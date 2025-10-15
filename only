@@ -1,0 +1,7 @@
+[Member] ---> (Register Account)
+[Member] ---> (Login)
+[Member] ---> (View Classes)
+[Member] ---> (Book Class)
+[Member] ---> (Cancel Booking)
+[Admin] ---> (Manage Classes)
+[Admin] ---> (Generate Report)
